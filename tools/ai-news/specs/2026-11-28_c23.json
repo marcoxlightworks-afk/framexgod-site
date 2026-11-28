@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-28",
+  "slug": "c23",
+  "code": "FXG-N023",
+  "tag": "AI × FILM",
+  "source": "SRC: SKY TG24 · NOV 26 2026",
+  "slides": [
+    {
+      "bg": "s1",
+      "head": "Luc Besson is finishing an\nanimated film generated with AI.",
+      "size": 42,
+      "lift": 60,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s2",
+      "head": "The news came from Turin.",
+      "body": "On November 26, Besson received the Stella della Mole award at the Torino Film Festival. Sky TG24 reported what he is working on now.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s3",
+      "head": "It is called Furious Five.",
+      "body": "Sky TG24 reports it is an animated film generated with Seedance 2.0, an AI video model. Besson is working to finish it.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.49
+      ]
+    },
+    {
+      "bg": "s4",
+      "head": "Expected in 2027.",
+      "body": "The film is expected to be released in 2027. Sky TG24 gives no cast, budget or distributor.",
+      "lift": 120,
+      "focus": [
+        0.56,
+        0.49
+      ]
+    },
+    {
+      "bg": "s5",
+      "head": "Fifteen people, not 2,000.",
+      "body": "In Turin, Besson said Hollywood studios have 2,000 people and his team was fifteen. He was talking about making The Transporter in 2002.",
+      "lift": 120,
+      "focus": [
+        0.44,
+        0.46
+      ]
+    },
+    {
+      "bg": "s6",
+      "tag": "FRAMEXGOD TAKE",
+      "head": "A veteran director picks AI.",
+      "body": "The director of Léon and The Fifth Element is finishing a feature with an AI video model. Story and taste decide the rest.",
+      "lift": 100,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s7",
+      "head": "Follow @framexgod\nfor AI × film news.",
+      "body": "New stories every week.",
+      "swipe": "@FRAMEXGOD",
+      "lift": 50,
+      "focus": [
+        0.6,
+        0.43
+      ],
+      "negative": false
+    }
+  ]
+}
