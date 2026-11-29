@@ -235,6 +235,17 @@
    "via": "publish.py",
    "code": "FXG-N023",
    "media_id": "18039993965662156"
+  },
+  {
+   "date": "2026-11-29",
+   "slug": "c24",
+   "n": 7,
+   "topic": "Laika CEO Travis Knight on AI and stop-motion (CNN via CP24, Nov 29 2026): Wildwood (released October 2026, Oscar frontrunner per CNN) used 233 puppets, 142,030 facial expressions, 132 hand-built sets, 2,804 shots; five years shooting and editing; budget est. ~$100M, ~$80M box office so far; 'A computer has never fallen in love'; audience decides",
+   "permalink": "https://www.instagram.com/p/DgV-olUDmdM/",
+   "posted_at": "2026-11-29T23:10:47+0000",
+   "via": "publish.py",
+   "code": "FXG-N024",
+   "media_id": "18001172454112727"
   }
  ],
  "covered_topics": [
@@ -260,6 +271,7 @@
   "The Chicks, heirs of Willie Colón and Sam Moore and 13 others join Jason Isbell's identity (right-of-publicity) class action against Suno; amended complaint Nov 24 2026 targets v6",
   "Tidal bans wholly AI-generated music from December 9 (announced Nov 24 2026): 43% of 90-day deliveries, 27 million AI-tagged tracks, 96% zero streams, 94% attributed to Suno, Ircam Amplify detection",
   "ElevenLabs in early talks to raise at a $33 billion valuation (Bloomberg, Nov 25 2026): Q1 2027 round, 50% above September's $22B, six times Suno's $5.4B, $700M annual recurring revenue",
-  "Luc Besson's AI-generated animated film Furious Five (Seedance 2.0, expected 2027), reported by Sky TG24 at the Torino Film Festival, Nov 26 2026"
+  "Luc Besson's AI-generated animated film Furious Five (Seedance 2.0, expected 2027), reported by Sky TG24 at the Torino Film Festival, Nov 26 2026",
+  "Laika / Travis Knight on AI vs handmade stop-motion, Wildwood production numbers (233 puppets, 142,030 faces, 2,804 shots), CNN via CP24, Nov 29 2026"
  ]
 }
