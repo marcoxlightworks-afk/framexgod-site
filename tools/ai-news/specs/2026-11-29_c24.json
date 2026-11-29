@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-29",
+  "slug": "c24",
+  "code": "FXG-N024",
+  "tag": "AI × FILM",
+  "source": "SRC: CNN VIA CP24 · NOV 29 2026",
+  "slides": [
+    {
+      "bg": "s1",
+      "head": "Laika's director says the future\nof AI in film is up to you.",
+      "size": 42,
+      "lift": 60,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s2",
+      "head": "A film made by hand.",
+      "body": "Travis Knight directed Wildwood, Laika's stop-motion feature released in October. CNN calls it an Oscar frontrunner for best animated feature.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "bg": "s3",
+      "head": "233 puppets. 142,030 faces.",
+      "body": "CNN reports 233 puppets, 142,030 interchangeable facial expressions, 132 hand-built sets and 2,804 stop-motion shots.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "bg": "s4",
+      "head": "Five years of work.",
+      "body": "Knight spent five years shooting and editing it. Laika has not released a budget. Observers estimate about $100 million, with about $80 million at the box office so far.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "bg": "s5",
+      "head": "Slow, and human.",
+      "body": "Knight told CNN stop-motion is “a very human way to make a movie.” He added: “A computer has never fallen in love.”",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "bg": "s6",
+      "tag": "FRAMEXGOD TAKE",
+      "head": "The audience decides.",
+      "body": "Knight says if the world loses interest in handmade films, Laika has to listen. What people choose to watch sets how far AI goes.",
+      "lift": 100,
+      "focus": [
+        0.35,
+        0.52
+      ]
+    },
+    {
+      "bg": "s7",
+      "head": "Follow @framexgod\nfor AI × film news.",
+      "body": "New stories every week.",
+      "swipe": "@FRAMEXGOD",
+      "lift": 50,
+      "focus": [
+        0.6,
+        0.43
+      ],
+      "negative": false
+    }
+  ]
+}
