@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-30",
+  "slug": "c25",
+  "code": "FXG-N025",
+  "tag": "AI × FILM",
+  "source": "SRC: THEPRINT · NOV 30 2026",
+  "slides": [
+    {
+      "bg": "s1",
+      "head": "Blanchett, Winslet and McKellen\nwant a UK law on AI deepfakes.",
+      "size": 42,
+      "lift": 60,
+      "focus": [
+        0.5,
+        0.455
+      ]
+    },
+    {
+      "bg": "s2",
+      "head": "An open letter.",
+      "body": "Actors’ union Equity, which represents 51,000 performers, issued the letter to Culture Secretary Lisa Nandy. More than two dozen people signed it.",
+      "lift": 120,
+      "focus": [
+        0.52,
+        0.52
+      ]
+    },
+    {
+      "bg": "s3",
+      "head": "Rights over personality.",
+      "body": "The letter asks for legal control over digital replicas of a person’s voice, mannerisms, movements and likeness. It covers a performer, a politician or a member of the public.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "bg": "s4",
+      "head": "“Industrial-scale theft.”",
+      "body": "The letter accuses AI companies of using song lyrics, novels and TV shows to train chatbots and video tools without artists’ consent.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "bg": "s5",
+      "head": "A consultation is expected.",
+      "body": "Citing The Guardian, ThePrint reports the UK culture department is expected to launch a consultation on digital replicas before the end of the year.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.68
+      ]
+    },
+    {
+      "bg": "s6",
+      "tag": "FRAMEXGOD TAKE",
+      "head": "Consent comes first.",
+      "body": "A face and a voice are part of the work. Before you clone anyone’s likeness for a project, get their permission in writing.",
+      "lift": 100,
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "bg": "s7",
+      "head": "Follow @framexgod\nfor AI × film news.",
+      "body": "New stories every week.",
+      "swipe": "@FRAMEXGOD",
+      "lift": 50,
+      "focus": [
+        0.6,
+        0.43
+      ],
+      "negative": false
+    }
+  ]
+}
