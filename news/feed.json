@@ -246,6 +246,14 @@
    "via": "publish.py",
    "code": "FXG-N024",
    "media_id": "18001172454112727"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "c25",
+   "n": 7,
+   "topic": "Equity open letter to UK Culture Secretary Lisa Nandy for AI personality rights (ThePrint, Nov 30 2026): signed by Cate Blanchett, Kate Winslet, Ian McKellen and more than two dozen in total; Equity represents 51,000 performers; control over digital replicas of voice, mannerisms, movements, likeness; accuses AI companies of 'industrial-scale theft'; DCMS consultation on digital replicas expected before end of year (per The Guardian)",
+   "permalink": "https://www.instagram.com/p/DgYjdYLjlAR/",
+   "posted_at": "2026-11-30T23:11:02+0000"
   }
  ],
  "covered_topics": [
@@ -272,6 +280,7 @@
   "Tidal bans wholly AI-generated music from December 9 (announced Nov 24 2026): 43% of 90-day deliveries, 27 million AI-tagged tracks, 96% zero streams, 94% attributed to Suno, Ircam Amplify detection",
   "ElevenLabs in early talks to raise at a $33 billion valuation (Bloomberg, Nov 25 2026): Q1 2027 round, 50% above September's $22B, six times Suno's $5.4B, $700M annual recurring revenue",
   "Luc Besson's AI-generated animated film Furious Five (Seedance 2.0, expected 2027), reported by Sky TG24 at the Torino Film Festival, Nov 26 2026",
-  "Laika / Travis Knight on AI vs handmade stop-motion, Wildwood production numbers (233 puppets, 142,030 faces, 2,804 shots), CNN via CP24, Nov 29 2026"
+  "Laika / Travis Knight on AI vs handmade stop-motion, Wildwood production numbers (233 puppets, 142,030 faces, 2,804 shots), CNN via CP24, Nov 29 2026",
+  "Equity open letter for UK AI personality rights (Blanchett, Winslet, McKellen; to Culture Secretary Lisa Nandy; ThePrint, Nov 30 2026): digital replicas of voice and likeness, 'industrial-scale theft', DCMS consultation expected by year end"
  ]
 }
