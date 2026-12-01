@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-01",
+  "slug": "c26",
+  "code": "FXG-N026",
+  "tag": "AI × MUSIC",
+  "source": "SRC: MUSIC BUSINESS WORLDWIDE · DEC 01 2026",
+  "slides": [
+    {
+      "bg": "s1",
+      "head": "Germany wants AI companies to pay\nfor what their models generate.",
+      "size": 42,
+      "lift": 60,
+      "focus": [
+        0.49,
+        0.37
+      ]
+    },
+    {
+      "bg": "s2",
+      "head": "A new EU-wide right.",
+      "body": "Berlin proposes a “remuneration right” for when generative AI produces text, music or video that competes with human work. News agency dpa has seen the paper, sent to a European Commission copyright consultation.",
+      "lift": 120,
+      "focus": [
+        0.34,
+        0.556
+      ]
+    },
+    {
+      "bg": "s3",
+      "head": "Pay at the output.",
+      "body": "Most of the argument so far is about what AI models train on. Under Germany’s plan, AI providers would also pay at the point where content is generated.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "bg": "s4",
+      "head": "Who gets paid.",
+      "body": "Money would flow through collecting societies, and only to rightsholders who offer their works for AI training free of charge. Those who object could still negotiate their own licensing deals.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "bg": "s5",
+      "head": "No draft law yet.",
+      "body": "The Commission has yet to publish a draft law. Per dpa, its work program lists a package touching on copyright for Q2 2027. Germany and 13 other EU states want a law sooner.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "bg": "s6",
+      "tag": "FRAMEXGOD TAKE",
+      "head": "Watch the output side.",
+      "body": "The fight is moving from what models learn to what they make. Berlin itself warns new rules could make AI models cost more.",
+      "lift": 100,
+      "focus": [
+        0.613,
+        0.354
+      ]
+    },
+    {
+      "bg": "s7",
+      "head": "Follow @framexgod\nfor AI × music news.",
+      "body": "New stories every week.",
+      "swipe": "@FRAMEXGOD",
+      "lift": 50,
+      "focus": [
+        0.6,
+        0.43
+      ],
+      "negative": false
+    }
+  ]
+}
