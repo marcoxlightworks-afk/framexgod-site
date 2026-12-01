@@ -257,6 +257,17 @@
    "via": "publish.py",
    "code": "FXG-N025",
    "media_id": "18123054521321056"
+  },
+  {
+   "date": "2026-12-01",
+   "slug": "c26",
+   "n": 7,
+   "topic": "Germany proposes EU-wide 'remuneration right' making AI providers pay when generative AI output (text, music, video) competes with human work (MBW Dec 1 2026, citing dpa/Handelsblatt Nov 27): in Berlin's submission to the European Commission copyright consultation; payment at the point of generation, via collecting societies, only to rightsholders who offer works for AI training free of charge; Commission has no draft law, package touching on copyright in Q2 2027 work program; Germany + 13 EU states urged legislation Nov 20",
+   "permalink": "https://www.instagram.com/p/DgbHvJXjlS7/",
+   "posted_at": "2026-12-01T23:06:31+0000",
+   "via": "publish.py",
+   "code": "FXG-N026",
+   "media_id": "18098488205170334"
   }
  ],
  "covered_topics": [
@@ -284,6 +295,7 @@
   "ElevenLabs in early talks to raise at a $33 billion valuation (Bloomberg, Nov 25 2026): Q1 2027 round, 50% above September's $22B, six times Suno's $5.4B, $700M annual recurring revenue",
   "Luc Besson's AI-generated animated film Furious Five (Seedance 2.0, expected 2027), reported by Sky TG24 at the Torino Film Festival, Nov 26 2026",
   "Laika / Travis Knight on AI vs handmade stop-motion, Wildwood production numbers (233 puppets, 142,030 faces, 2,804 shots), CNN via CP24, Nov 29 2026",
-  "Equity open letter for UK AI personality rights (Blanchett, Winslet, McKellen; to Culture Secretary Lisa Nandy; ThePrint, Nov 30 2026): digital replicas of voice and likeness, 'industrial-scale theft', DCMS consultation expected by year end"
+  "Equity open letter for UK AI personality rights (Blanchett, Winslet, McKellen; to Culture Secretary Lisa Nandy; ThePrint, Nov 30 2026): digital replicas of voice and likeness, 'industrial-scale theft', DCMS consultation expected by year end",
+  "Germany's proposed EU-wide remuneration right for AI-generated output (German submission to the European Commission copyright consultation, dpa Nov 27 2026; MBW Dec 1 2026): pay at generation via collecting societies, only for rightsholders who allow free training; no draft law yet, Q2 2027 package"
  ]
 }
