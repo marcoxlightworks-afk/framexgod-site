@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-02",
+  "slug": "c27",
+  "code": "FXG-N027",
+  "tag": "AI × MUSIC",
+  "source": "SRC: MUSIC BUSINESS WORLDWIDE · DEC 02 2026",
+  "slides": [
+    {
+      "bg": "s1",
+      "head": "A judge orders Udio to hand Sony\na sample of what users typed.",
+      "size": 42,
+      "lift": 60,
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "bg": "s2",
+      "head": "Due December 18.",
+      "body": "Judge Jeannette A. Vargas of the federal court in New York set the deadline. The order entered the docket on December 1. Sony Music sued Udio in June 2024.",
+      "lift": 120,
+      "focus": [
+        0.41,
+        0.474
+      ]
+    },
+    {
+      "bg": "s3",
+      "head": "Prompts and outputs.",
+      "body": "The logs are Udio’s records of the prompts users typed into its AI music generator, and of the tracks it produced in response. A neutral statistician is designing the sample.",
+      "lift": 120,
+      "focus": [
+        0.46,
+        0.374
+      ]
+    },
+    {
+      "bg": "s4",
+      "head": "The last major suing.",
+      "body": "Universal Music Group settled with Udio in October 2025 and Warner Music Group the following month. Sony is the only major record company still suing.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "bg": "s5",
+      "head": "The stakes.",
+      "body": "Sony’s second suit covers 30,117 recordings. At up to $150,000 per work, MBW puts the theoretical exposure above $4.5 billion. Udio argues its training is fair use.",
+      "lift": 120,
+      "focus": [
+        0.495,
+        0.4
+      ]
+    },
+    {
+      "bg": "s6",
+      "tag": "FRAMEXGOD TAKE",
+      "head": "Prompts are records.",
+      "body": "What you type into an AI music tool is stored. In this case, a court wants to see a sample of it.",
+      "lift": 100,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s7",
+      "head": "Follow @framexgod\nfor AI × music news.",
+      "body": "New stories every week.",
+      "swipe": "@FRAMEXGOD",
+      "lift": 50,
+      "focus": [
+        0.6,
+        0.43
+      ],
+      "negative": false
+    }
+  ]
+}
