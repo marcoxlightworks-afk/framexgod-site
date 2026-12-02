@@ -268,6 +268,17 @@
    "via": "publish.py",
    "code": "FXG-N026",
    "media_id": "18098488205170334"
+  },
+  {
+   "date": "2026-12-02",
+   "slug": "c27",
+   "n": 7,
+   "topic": "Udio ordered to produce a sample of its prompt and output logs to Sony Music by Dec 18 2026 (order by Judge Jeannette A. Vargas, SDNY, entered Dec 1 2026; MBW Dec 2 2026): neutral statistician designs the sample; UMG settled Oct 2025, Warner the following month, Sony the only major still suing; second suit 30,117 recordings, theoretical exposure above $4.5B at $150,000 per work; Udio argues fair use",
+   "permalink": "https://www.instagram.com/p/DgdtcHKjvny/",
+   "posted_at": "2026-12-02T23:14:24+0000",
+   "code": "FXG-N027",
+   "via": "publish.py",
+   "media_id": "18110987294205541"
   }
  ],
  "covered_topics": [
@@ -296,6 +307,7 @@
   "Luc Besson's AI-generated animated film Furious Five (Seedance 2.0, expected 2027), reported by Sky TG24 at the Torino Film Festival, Nov 26 2026",
   "Laika / Travis Knight on AI vs handmade stop-motion, Wildwood production numbers (233 puppets, 142,030 faces, 2,804 shots), CNN via CP24, Nov 29 2026",
   "Equity open letter for UK AI personality rights (Blanchett, Winslet, McKellen; to Culture Secretary Lisa Nandy; ThePrint, Nov 30 2026): digital replicas of voice and likeness, 'industrial-scale theft', DCMS consultation expected by year end",
-  "Germany's proposed EU-wide remuneration right for AI-generated output (German submission to the European Commission copyright consultation, dpa Nov 27 2026; MBW Dec 1 2026): pay at generation via collecting societies, only for rightsholders who allow free training; no draft law yet, Q2 2027 package"
+  "Germany's proposed EU-wide remuneration right for AI-generated output (German submission to the European Commission copyright consultation, dpa Nov 27 2026; MBW Dec 1 2026): pay at generation via collecting societies, only for rightsholders who allow free training; no draft law yet, Q2 2027 package",
+  "Udio ordered to hand Sony Music a sample of its prompt and output logs by December 18 2026 (Judge Vargas, SDNY, order entered Dec 1 2026; MBW Dec 2 2026); Sony the last major still suing Udio; 30,117 recordings, $4.5B theoretical exposure"
  ]
 }
