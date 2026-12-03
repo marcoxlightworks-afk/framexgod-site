@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-03",
+  "slug": "c28",
+  "code": "FXG-N028",
+  "tag": "AI × FILM",
+  "source": "SRC: REUTERS VIA BUSINESSWORLD · DEC 03 2026",
+  "slides": [
+    {
+      "bg": "s1",
+      "head": "Val Kilmer’s AI-generated role\nwill reach audiences next year.",
+      "size": 42,
+      "lift": 60,
+      "focus": [
+        0.37,
+        0.43
+      ]
+    },
+    {
+      "bg": "s2",
+      "head": "Now due in 2027.",
+      "body": "Director Coerte Voorhees said in an interview at the Reuters NEXT Conference in New York on December 2 that the film will “absolutely” be released next year. The filmmakers had hoped for 2026.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s3",
+      "head": "A 4.5-hour cut.",
+      "body": "The film is called As Deep as the Grave. Voorhees, who also wrote it, said he is editing down a cut that runs four and a half hours.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s4",
+      "head": "The role he wanted.",
+      "body": "Kilmer wanted to play a Catholic priest in the film but became too ill. He died in April 2025. The project was announced in March with the blessing of his children.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s5",
+      "head": "The debate.",
+      "body": "Coerte and John Voorhees call the project an example of using the technology ethically. Reuters notes that actors fear losing work to synthetic performers and worry how their images will be used after they die.",
+      "lift": 120,
+      "focus": [
+        0.32,
+        0.526
+      ]
+    },
+    {
+      "bg": "s6",
+      "tag": "FRAMEXGOD TAKE",
+      "head": "Consent comes first.",
+      "body": "This performance exists with the blessing of the actor’s family. That is the part every AI likeness project will be asked about.",
+      "lift": 100,
+      "focus": [
+        0.65,
+        0.526
+      ]
+    },
+    {
+      "bg": "s7",
+      "head": "Follow @framexgod\nfor AI × film news.",
+      "body": "New stories every week.",
+      "swipe": "@FRAMEXGOD",
+      "lift": 50,
+      "focus": [
+        0.6,
+        0.43
+      ],
+      "negative": false
+    }
+  ]
+}
