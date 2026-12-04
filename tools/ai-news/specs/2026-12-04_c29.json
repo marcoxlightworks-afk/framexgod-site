@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-04",
+  "slug": "c29",
+  "code": "FXG-N029",
+  "tag": "AI × MUSIC",
+  "source": "SRC: YOUTUBE OFFICIAL BLOG · DEC 04 2026",
+  "slides": [
+    {
+      "bg": "s1",
+      "head": "YouTube is cutting fully AI tracks\nout of subscription payouts.",
+      "size": 42,
+      "lift": 60,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s2",
+      "head": "Out of the payout pool.",
+      "body": "YouTube says it is rolling out changes to exclude tracks that are fully AI from subscription payouts. Michael Nash of Universal Music Group called it “a very meaningful step.”",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "bg": "s3",
+      "head": "A detector for voices.",
+      "body": "YouTube is also starting to roll out a tool for artists and their representatives. It scans YouTube for AI-generated content that simulates a participating artist’s voice.",
+      "lift": 120,
+      "focus": [
+        0.49,
+        0.33
+      ]
+    },
+    {
+      "bg": "s4",
+      "head": "The artist decides.",
+      "body": "When the tool finds a match, the artist chooses whether to request removal or leave it up. Many artists already use YouTube’s likeness detection for AI videos that use their face.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s5",
+      "head": "What is not said.",
+      "body": "The post is by Waleed Diab, YouTube’s Global Head of Recorded Music Business Development. It gives no date for the payout change, no definition of fully AI and no word on ad revenue.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.38
+      ]
+    },
+    {
+      "bg": "s6",
+      "tag": "FRAMEXGOD TAKE",
+      "head": "Human work gets paid.",
+      "body": "On YouTube, fully AI tracks stop earning from subscriptions. For anyone making music with AI tools, how much of the song is yours now matters.",
+      "lift": 100,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s7",
+      "head": "Follow @framexgod\nfor AI × music news.",
+      "body": "New stories every week.",
+      "swipe": "@FRAMEXGOD",
+      "lift": 50,
+      "focus": [
+        0.6,
+        0.43
+      ],
+      "negative": false
+    }
+  ]
+}
