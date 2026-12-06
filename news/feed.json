@@ -301,6 +301,17 @@
    "code": "FXG-N029",
    "via": "publish.py",
    "media_id": "17983095705151855"
+  },
+  {
+   "date": "2026-12-06",
+   "slug": "c30",
+   "n": 7,
+   "topic": "Gods Don't Give Gifts opens in a Los Angeles theater (limited release, Friday Dec 4 2026; CBS News, Kelly O'Grady, Dec 4 2026): CBS calls it the first major theatrical release of a fully AI feature; directed by Zack London, produced by Fable Studios; every image generative AI, voices and music human, about 31 people, a year of 60-hour weeks; Motion Picture Academy ruled it ineligible for the animated Oscars category; wider release in January",
+   "permalink": "https://www.instagram.com/p/DgnL6idEXx7/",
+   "posted_at": "2026-12-06T15:33:54+0000",
+   "code": "FXG-N030",
+   "via": "publish.py",
+   "media_id": "17900389074413495"
   }
  ],
  "covered_topics": [
@@ -332,6 +343,7 @@
   "Germany's proposed EU-wide remuneration right for AI-generated output (German submission to the European Commission copyright consultation, dpa Nov 27 2026; MBW Dec 1 2026): pay at generation via collecting societies, only for rightsholders who allow free training; no draft law yet, Q2 2027 package",
   "Udio ordered to hand Sony Music a sample of its prompt and output logs by December 18 2026 (Judge Vargas, SDNY, order entered Dec 1 2026; MBW Dec 2 2026); Sony the last major still suing Udio; 30,117 recordings, $4.5B theoretical exposure",
   "Val Kilmer AI-generated performance in As Deep as the Grave now due for release in 2027 (Coerte Voorhees at Reuters NEXT, Dec 2 2026; Reuters via BusinessWorld Dec 3 2026): 4.5-hour cut being edited down, family's blessing, Catholic priest role",
-  "YouTube excludes fully AI tracks from subscription payouts and rolls out singing-voice detection for artists (YouTube Official Blog, Dec 4 2026); labels songs where AI plays a significant part"
+  "YouTube excludes fully AI tracks from subscription payouts and rolls out singing-voice detection for artists (YouTube Official Blog, Dec 4 2026); labels songs where AI plays a significant part",
+  "Gods Don't Give Gifts theatrical opening in Los Angeles (Dec 4 2026) and the Academy ruling it ineligible for Best Animated Feature (CBS News, Dec 4 2026); about 31 people, wider release in January"
  ]
 }
