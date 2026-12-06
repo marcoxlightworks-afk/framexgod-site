@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-06",
+  "slug": "c30",
+  "code": "FXG-N030",
+  "tag": "AI × FILM",
+  "source": "SRC: CBS NEWS · DEC 04 2026",
+  "slides": [
+    {
+      "bg": "s1",
+      "head": "A fully AI feature film just opened\nin a Los Angeles theater.",
+      "size": 42,
+      "lift": 60,
+      "focus": [
+        0.4,
+        0.43
+      ]
+    },
+    {
+      "bg": "s2",
+      "head": "Every image is generated.",
+      "body": "Gods Don’t Give Gifts is a dark science fiction film directed by Zack London. Every image in it was created with generative AI. Fable Studios, an AI startup, produced it.",
+      "lift": 120,
+      "focus": [
+        0.57,
+        0.39
+      ]
+    },
+    {
+      "bg": "s3",
+      "head": "The people are real.",
+      "body": "London told CBS News about 31 people worked on the movie. He says the voices and the music are still human.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "bg": "s4",
+      "head": "A year of 60-hour weeks.",
+      "body": "London says it was not a button press. He describes “a full team spending a year working 60-hour weeks.”",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s5",
+      "head": "No animated Oscar.",
+      "body": "CBS News reports the Motion Picture Academy ruled the film ineligible for the animated Oscars category, under rules that define animation as a human craft.",
+      "lift": 120,
+      "focus": [
+        0.42,
+        0.54
+      ]
+    },
+    {
+      "bg": "s6",
+      "tag": "FRAMEXGOD TAKE",
+      "head": "The tool is not the team.",
+      "body": "A fully AI film still took about 31 people and a year. The limited run is in Los Angeles this week, with a wider release in January.",
+      "lift": 100,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s7",
+      "head": "Follow @framexgod\nfor AI × film news.",
+      "body": "New stories every week.",
+      "swipe": "@FRAMEXGOD",
+      "lift": 50,
+      "focus": [
+        0.6,
+        0.43
+      ],
+      "negative": false
+    }
+  ]
+}
