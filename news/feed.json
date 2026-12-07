@@ -312,6 +312,17 @@
    "code": "FXG-N030",
    "via": "publish.py",
    "media_id": "17900389074413495"
+  },
+  {
+   "date": "2026-12-07",
+   "slug": "c31",
+   "n": 7,
+   "topic": "Suno endorses YouTube's exclusion of fully AI-generated tracks from monetization (Suno blog, Mikey Shulman, 'Promoting Human Artistry and a Healthy Music Ecosystem', Dec 7 2026): agrees 'with the spirit of YouTube's decision'; monetizability by human effort and intent, not tools; Suno Liner Notes (private read-only opt-in links showing human artistry) and an optional human-authored badge for songs with a minimum verifiable amount of human creativity, in the coming weeks; no threshold given",
+   "permalink": "https://www.instagram.com/p/DgqkfvvDjz2/",
+   "posted_at": "2026-12-07T23:06:25+0000",
+   "code": "FXG-N031",
+   "via": "publish.py",
+   "media_id": "17996961072077139"
   }
  ],
  "covered_topics": [
@@ -344,6 +355,7 @@
   "Udio ordered to hand Sony Music a sample of its prompt and output logs by December 18 2026 (Judge Vargas, SDNY, order entered Dec 1 2026; MBW Dec 2 2026); Sony the last major still suing Udio; 30,117 recordings, $4.5B theoretical exposure",
   "Val Kilmer AI-generated performance in As Deep as the Grave now due for release in 2027 (Coerte Voorhees at Reuters NEXT, Dec 2 2026; Reuters via BusinessWorld Dec 3 2026): 4.5-hour cut being edited down, family's blessing, Catholic priest role",
   "YouTube excludes fully AI tracks from subscription payouts and rolls out singing-voice detection for artists (YouTube Official Blog, Dec 4 2026); labels songs where AI plays a significant part",
-  "Gods Don't Give Gifts theatrical opening in Los Angeles (Dec 4 2026) and the Academy ruling it ineligible for Best Animated Feature (CBS News, Dec 4 2026); about 31 people, wider release in January"
+  "Gods Don't Give Gifts theatrical opening in Los Angeles (Dec 4 2026) and the Academy ruling it ineligible for Best Animated Feature (CBS News, Dec 4 2026); about 31 people, wider release in January",
+  "Suno backs YouTube's move to exclude fully AI tracks from monetization and plans Suno Liner Notes plus a human-authored badge (Suno blog, Mikey Shulman, Dec 7 2026)"
  ]
 }
