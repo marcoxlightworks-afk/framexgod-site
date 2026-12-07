@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-07",
+  "slug": "c31",
+  "code": "FXG-N031",
+  "tag": "AI × MUSIC",
+  "source": "SRC: SUNO BLOG · DEC 07 2026",
+  "slides": [
+    {
+      "bg": "s1",
+      "head": "Suno backs YouTube’s plan to cut\nfully AI tracks from monetization.",
+      "size": 42,
+      "lift": 60,
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "bg": "s2",
+      "head": "Suno agrees with YouTube.",
+      "body": "In a December 7 post, CEO Mikey Shulman writes that Suno agrees “with the spirit of YouTube’s decision” to exclude fully AI-generated tracks from monetization.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s3",
+      "head": "Effort, not tools.",
+      "body": "Shulman writes that whether music can earn money should be decided by “human effort and intent,” not purely by the tools used to make it.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s4",
+      "head": "Suno Liner Notes.",
+      "body": "Creators will be able to make private, read-only links that show how much human artistry and effort went into a song. Sharing them is opt-in.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s5",
+      "head": "A human-authored badge.",
+      "body": "Songs with a minimum verifiable amount of human creativity can carry the badge. The post gives no number for that minimum. Both features are due in the coming weeks.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s6",
+      "tag": "FRAMEXGOD TAKE",
+      "head": "Keep your process.",
+      "body": "Proof of the work is becoming part of the release. Save your demos, stems and drafts.",
+      "lift": 100,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s7",
+      "head": "Follow @framexgod\nfor AI × music news.",
+      "body": "New stories every week.",
+      "swipe": "@FRAMEXGOD",
+      "lift": 50,
+      "focus": [
+        0.6,
+        0.43
+      ],
+      "negative": false
+    }
+  ]
+}
