@@ -323,6 +323,17 @@
    "code": "FXG-N031",
    "via": "publish.py",
    "media_id": "17996961072077139"
+  },
+  {
+   "date": "2026-12-08",
+   "slug": "c32",
+   "n": 7,
+   "topic": "Alibaba launches HappyWan AI video model (TechNode, Jessie Wu, Dec 8 2026): up to 45 seconds of video in a single pass; up to 70 reference materials per task (50 images, 10 videos, 10 audio files); developed by the ATH Multimodal Generation Lab on Wan and HappyHorse; standard API RMB 0.3/0.6/1.2 per second at 480P/720P/1080P, 45 seconds at 1080P = RMB 54 ($8.1); timestamp-based localized editing; Alibaba acknowledges room for improvement in spatial consistency and character positioning between shots",
+   "permalink": "https://www.instagram.com/p/DgtJTg_jp_b/",
+   "posted_at": "2026-12-08T23:06:34+0000",
+   "code": "FXG-N032",
+   "via": "publish.py",
+   "media_id": "18102065213558828"
   }
  ],
  "covered_topics": [
@@ -356,6 +367,7 @@
   "Val Kilmer AI-generated performance in As Deep as the Grave now due for release in 2027 (Coerte Voorhees at Reuters NEXT, Dec 2 2026; Reuters via BusinessWorld Dec 3 2026): 4.5-hour cut being edited down, family's blessing, Catholic priest role",
   "YouTube excludes fully AI tracks from subscription payouts and rolls out singing-voice detection for artists (YouTube Official Blog, Dec 4 2026); labels songs where AI plays a significant part",
   "Gods Don't Give Gifts theatrical opening in Los Angeles (Dec 4 2026) and the Academy ruling it ineligible for Best Animated Feature (CBS News, Dec 4 2026); about 31 people, wider release in January",
-  "Suno backs YouTube's move to exclude fully AI tracks from monetization and plans Suno Liner Notes plus a human-authored badge (Suno blog, Mikey Shulman, Dec 7 2026)"
+  "Suno backs YouTube's move to exclude fully AI tracks from monetization and plans Suno Liner Notes plus a human-authored badge (Suno blog, Mikey Shulman, Dec 7 2026)",
+  "Alibaba HappyWan AI video model launch (Dec 8 2026; TechNode): 45-second single-pass generation, 70 reference inputs, RMB 1.2 ($0.18) per second at 1080P; also on fal from Dec 7 2026"
  ]
 }
