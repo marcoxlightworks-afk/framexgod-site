@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-08",
+  "slug": "c32",
+  "code": "FXG-N032",
+  "tag": "AI × TECH",
+  "source": "SRC: TECHNODE · DEC 08 2026",
+  "slides": [
+    {
+      "bg": "s1",
+      "head": "Alibaba’s new video model makes\n45-second clips in a single run.",
+      "size": 42,
+      "lift": 60,
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "bg": "s2",
+      "head": "45 seconds, one pass.",
+      "body": "Alibaba launched HappyWan on December 8. It generates up to 45 seconds of video in a single pass.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s3",
+      "head": "70 references per task.",
+      "body": "One generation task accepts up to 70 reference materials: 50 images, 10 videos and 10 audio files.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s4",
+      "head": "$8.10 for 45 seconds.",
+      "body": "The standard API costs RMB 1.2 ($0.18) per second at 1080P. A 45-second clip at that tier comes to RMB 54, about $8.10.",
+      "lift": 120,
+      "focus": [
+        0.32,
+        0.5
+      ]
+    },
+    {
+      "bg": "s5",
+      "head": "Not solved yet.",
+      "body": "Alibaba acknowledges there is still room for improvement in spatial consistency and character positioning between shots.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s6",
+      "tag": "FRAMEXGOD TAKE",
+      "head": "Plan the shot first.",
+      "body": "Longer clips reward planning. Alibaba itself recommends rough composition sketches and character positioning diagrams.",
+      "lift": 100,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s7",
+      "head": "Follow @framexgod\nfor AI × tech news.",
+      "body": "New stories every week.",
+      "swipe": "@FRAMEXGOD",
+      "lift": 50,
+      "focus": [
+        0.6,
+        0.43
+      ],
+      "negative": false
+    }
+  ]
+}
