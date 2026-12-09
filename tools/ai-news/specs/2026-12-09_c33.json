@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-09",
+  "slug": "c33",
+  "code": "FXG-N033",
+  "tag": "AI × MUSIC",
+  "source": "SRC: MUSIC BUSINESS WORLDWIDE · DEC 08 2026",
+  "slides": [
+    {
+      "bg": "s1",
+      "head": "The UK’s top songwriting awards\nnow bar AI-generated material.",
+      "size": 42,
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "bg": "s2",
+      "head": "No AI-generated material.",
+      "body": "The Ivors Academy announced the rule on December 7. Music containing AI-generated material is no longer eligible for an Ivor Novello Award.",
+      "lift": 120,
+      "focus": [
+        0.44,
+        0.4
+      ]
+    },
+    {
+      "bg": "s3",
+      "head": "The old line was 90%.",
+      "body": "The Academy’s rules for 2026 required at least 90% human authorship. The new rule replaces that threshold.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s4",
+      "head": "The Grammys allow it.",
+      "body": "Grammy rules from 2023 allow works containing AI if the human component is meaningful and more than de minimis.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s5",
+      "head": "Entries close January 22.",
+      "body": "The rule covers the 72nd Ivors, held in London on May 20, 2027. The report does not say how entries will be checked.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.47
+      ]
+    },
+    {
+      "bg": "s6",
+      "tag": "FRAMEXGOD TAKE",
+      "head": "Keep your session files.",
+      "body": "When an award asks how a song was made, your drafts and project files are the record of who wrote it.",
+      "lift": 100,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s7",
+      "head": "Follow @framexgod\nfor AI × music news.",
+      "body": "New stories every week.",
+      "swipe": "@FRAMEXGOD",
+      "lift": 50,
+      "focus": [
+        0.6,
+        0.43
+      ],
+      "negative": false
+    }
+  ]
+}
