@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-10",
+  "slug": "c34",
+  "code": "FXG-N034",
+  "tag": "AI × FILM",
+  "source": "SRC: MAGNIFIC VIA PR NEWSWIRE · DEC 10 2026",
+  "slides": [
+    {
+      "bg": "s1",
+      "head": "Film professionals use 2.8x more\nAI credits than other fields.",
+      "size": 42,
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "bg": "s2",
+      "head": "2.8x the credits.",
+      "body": "Magnific’s first Hollywood and AI report uses its own platform data, October 2025 to October 2026. Film professionals consume 2.8x more AI credits a month than other users.",
+      "lift": 60,
+      "focus": [
+        0.27,
+        0.585
+      ]
+    },
+    {
+      "bg": "s3",
+      "head": "Seedance leads at 42%.",
+      "body": "ByteDance’s Seedance accounts for 42% of video generations among film professionals. Among other professionals it is 27%.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s4",
+      "head": "From 16% to 75%.",
+      "body": "Entertainment companies used Seedance for 75% of their video generations in 2026. Last year it was 16%.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s5",
+      "head": "They start from footage.",
+      "body": "23% of film professionals start from existing video when they generate new media. For other professionals it is 11%.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s6",
+      "tag": "FRAMEXGOD TAKE",
+      "head": "Shoot your own plates.",
+      "body": "The professionals bring their own material and a clear idea of the shot, then generate. Footage you shot is still your best input.",
+      "lift": 100,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s7",
+      "head": "Follow @framexgod\nfor AI × film news.",
+      "body": "New stories every week.",
+      "swipe": "@FRAMEXGOD",
+      "lift": 50,
+      "focus": [
+        0.6,
+        0.43
+      ],
+      "negative": false
+    }
+  ]
+}
