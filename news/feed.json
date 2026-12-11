@@ -356,6 +356,17 @@
    "code": "FXG-N034",
    "via": "publish.py",
    "media_id": "17946066174392380"
+  },
+  {
+   "date": "2026-12-11",
+   "slug": "c35",
+   "n": 7,
+   "topic": "Black Forest Labs releases FLUX 3.1 Video (BFL blog, Dec 9 2026; Dataconomy Dec 11 2026): one request can mix images, video clips and audio, generates video with sound; first on both Design Arena reference-to-video leaderboards (1338 Elo Multi-Image to Video, 1400 Multimodal to Video, quality setting); five-second 720p video from two reference images in 28.1 seconds, more than 2.4x faster than the average model; BFL says very long videos, many references and some action-heavy scenes are still harder, advises one to three references per shot",
+   "permalink": "https://www.instagram.com/p/Dg04crFkVgI/",
+   "posted_at": "2026-12-11T23:13:11+0000",
+   "code": "FXG-N035",
+   "via": "publish.py",
+   "media_id": "18112343906579900"
   }
  ],
  "covered_topics": [
@@ -392,6 +403,7 @@
   "Suno backs YouTube's move to exclude fully AI tracks from monetization and plans Suno Liner Notes plus a human-authored badge (Suno blog, Mikey Shulman, Dec 7 2026)",
   "Alibaba HappyWan AI video model launch (Dec 8 2026; TechNode): 45-second single-pass generation, 70 reference inputs, RMB 1.2 ($0.18) per second at 1080P; also on fal from Dec 7 2026",
   "The Ivors Academy bars music containing AI-generated material from the Ivor Novello Awards from 2027, replacing the 90% human-authorship rule (announced Dec 7 2026; MBW Dec 8 2026); entries close Jan 22 2027, ceremony May 20 2027",
-  "Magnific 'Hollywood and AI in 2026' report (Dec 10 2026, PR Newswire): film professionals use 2.8x more AI credits, Seedance 42% of film professionals' video generations and 75% at entertainment companies (16% last year), 23% start from existing video"
+  "Magnific 'Hollywood and AI in 2026' report (Dec 10 2026, PR Newswire): film professionals use 2.8x more AI credits, Seedance 42% of film professionals' video generations and 75% at entertainment companies (16% last year), 23% start from existing video",
+  "Black Forest Labs FLUX 3.1 Video launch (Dec 9 2026, BFL blog): first on both Design Arena reference-to-video leaderboards (1338 / 1400 Elo), 28.1 seconds for a five-second 720p video from two references, images + video clips + audio in one request"
  ]
 }
