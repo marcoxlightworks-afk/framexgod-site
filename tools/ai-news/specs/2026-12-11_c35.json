@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-11",
+  "slug": "c35",
+  "code": "FXG-N035",
+  "tag": "AI × TECH",
+  "source": "SRC: BLACK FOREST LABS · DEC 09 2026",
+  "slides": [
+    {
+      "bg": "s1",
+      "head": "FLUX 3.1 Video debuts at number one\nfor reference-to-video.",
+      "size": 42,
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "bg": "s2",
+      "head": "Built around references.",
+      "body": "Black Forest Labs released FLUX 3.1 Video on December 9. One request can mix images, video clips and audio, and the model generates video with sound.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s3",
+      "head": "First on both boards.",
+      "body": "Design Arena ranks it first on both reference-to-video leaderboards: 1338 Elo in Multi-Image to Video and 1400 in Multimodal to Video, at the quality setting.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.42
+      ]
+    },
+    {
+      "bg": "s4",
+      "head": "28.1 seconds.",
+      "body": "A five-second 720p video from two reference images takes 28.1 seconds. Black Forest Labs says that is more than 2.4x faster than the average model.",
+      "lift": 120,
+      "focus": [
+        0.49,
+        0.49
+      ]
+    },
+    {
+      "bg": "s5",
+      "head": "What is still hard.",
+      "body": "Black Forest Labs says very long videos, prompts with many references and some action-heavy scenes are still harder.",
+      "lift": 120,
+      "focus": [
+        0.49,
+        0.51
+      ]
+    },
+    {
+      "bg": "s6",
+      "tag": "FRAMEXGOD TAKE",
+      "head": "One short shot at a time.",
+      "body": "The maker’s own advice is one to three references per shot. Lock your character and product frames first, then generate.",
+      "lift": 100,
+      "focus": [
+        0.5,
+        0.64
+      ]
+    },
+    {
+      "bg": "s7",
+      "head": "Follow @framexgod\nfor AI × tech news.",
+      "body": "New stories every week.",
+      "swipe": "@FRAMEXGOD",
+      "lift": 50,
+      "focus": [
+        0.6,
+        0.43
+      ],
+      "negative": false
+    }
+  ]
+}
