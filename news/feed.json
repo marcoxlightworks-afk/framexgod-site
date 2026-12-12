@@ -367,6 +367,17 @@
    "code": "FXG-N035",
    "via": "publish.py",
    "media_id": "18112343906579900"
+  },
+  {
+   "date": "2026-12-12",
+   "slug": "c36",
+   "n": 7,
+   "topic": "Pew Research Center 'Americans' Views of AI Turned More Negative in 2026' (Dec 9 2026; survey of 5,273 U.S. adults, Oct 12-18 2026): 52% say AI's impact on arts and entertainment over the next 20 years will be negative, up from 39% in 2024; ages 18-29 from 47% to 69%, 65+ from 32% to 40%; 72% say AI is moving too quickly, up from 63% in February 2026",
+   "permalink": "https://www.instagram.com/p/Dg3dV9WEbEL/",
+   "posted_at": "2026-12-12T23:14:03+0000",
+   "code": "FXG-N036",
+   "via": "publish.py",
+   "media_id": "18120172223606830"
   }
  ],
  "covered_topics": [
@@ -404,6 +415,7 @@
   "Alibaba HappyWan AI video model launch (Dec 8 2026; TechNode): 45-second single-pass generation, 70 reference inputs, RMB 1.2 ($0.18) per second at 1080P; also on fal from Dec 7 2026",
   "The Ivors Academy bars music containing AI-generated material from the Ivor Novello Awards from 2027, replacing the 90% human-authorship rule (announced Dec 7 2026; MBW Dec 8 2026); entries close Jan 22 2027, ceremony May 20 2027",
   "Magnific 'Hollywood and AI in 2026' report (Dec 10 2026, PR Newswire): film professionals use 2.8x more AI credits, Seedance 42% of film professionals' video generations and 75% at entertainment companies (16% last year), 23% start from existing video",
-  "Black Forest Labs FLUX 3.1 Video launch (Dec 9 2026, BFL blog): first on both Design Arena reference-to-video leaderboards (1338 / 1400 Elo), 28.1 seconds for a five-second 720p video from two references, images + video clips + audio in one request"
+  "Black Forest Labs FLUX 3.1 Video launch (Dec 9 2026, BFL blog): first on both Design Arena reference-to-video leaderboards (1338 / 1400 Elo), 28.1 seconds for a five-second 720p video from two references, images + video clips + audio in one request",
+  "Pew Research Center survey on AI's impact on arts and entertainment (Dec 9 2026): 52% of U.S. adults expect a negative impact, up from 39% in 2024; ages 18-29 at 69%; 72% say AI is moving too quickly"
  ]
 }
