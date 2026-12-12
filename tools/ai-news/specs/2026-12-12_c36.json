@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-12",
+  "slug": "c36",
+  "code": "FXG-N036",
+  "tag": "AI × FILM",
+  "source": "SRC: PEW RESEARCH CENTER · DEC 09 2026",
+  "slides": [
+    {
+      "bg": "s1",
+      "head": "Most Americans now expect AI\nto hurt arts and entertainment.",
+      "size": 42,
+      "lift": 120,
+      "focus": [
+        0.33,
+        0.53
+      ]
+    },
+    {
+      "bg": "s2",
+      "head": "52 percent say negative.",
+      "body": "Pew Research Center surveyed 5,273 U.S. adults from October 12 to 18. 52% say AI’s impact on arts and entertainment over the next 20 years will be negative.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "bg": "s3",
+      "head": "Up from 39 percent.",
+      "body": "In 2024, 39% of U.S. adults gave that answer. That is a rise of 13 points in two years.",
+      "lift": 120,
+      "focus": [
+        0.576,
+        0.37
+      ]
+    },
+    {
+      "bg": "s4",
+      "head": "Young adults moved most.",
+      "body": "Among adults 18 to 29, the negative share rose from 47% to 69%. Among those 65 and older, it rose from 32% to 40%.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "bg": "s5",
+      "head": "Too fast, most say.",
+      "body": "72% of U.S. adults say AI is moving too quickly. In February, 63% said so.",
+      "lift": 120,
+      "focus": [
+        0.537,
+        0.527
+      ]
+    },
+    {
+      "bg": "s6",
+      "tag": "FRAMEXGOD TAKE",
+      "head": "Show the human work.",
+      "body": "The audience is getting more skeptical, and the young fastest. Say who made the work and how, and let the craft show.",
+      "lift": 100,
+      "focus": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "bg": "s7",
+      "head": "Follow @framexgod\nfor AI × film news.",
+      "body": "New stories every week.",
+      "swipe": "@FRAMEXGOD",
+      "lift": 50,
+      "focus": [
+        0.6,
+        0.43
+      ],
+      "negative": false
+    }
+  ]
+}
