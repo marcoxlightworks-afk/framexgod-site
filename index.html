@@ -416,8 +416,8 @@ footer{background:transparent}
 .btn,.cta{background:#EDEBE6!important;color:#0a0a0a!important;text-shadow:none!important;border-radius:0!important}
 .btn:hover,.cta:hover{background:#fff!important}
 #journey-dim{display:none!important}
-#journey{display:block!important;z-index:-1!important;background:transparent!important;mix-blend-mode:screen;opacity:0!important}
-body.jon #journey{opacity:.6!important}
+#journey{display:none!important;z-index:-1!important;background:transparent!important;mix-blend-mode:screen;opacity:0!important}
+
 .tier,.mt,.dealbar,#bookform,#bookform .f,#bookform input,#bookform select,#bookform textarea{background:rgba(10,10,10,.5)!important;-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
 p,li,dd,.mono,.dim,label,small,.row span,.cap{text-shadow:0 1px 3px rgba(0,0,0,.95),0 0 14px rgba(0,0,0,.7)}
 .work{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;grid-auto-rows:auto!important;gap:0!important}
@@ -427,17 +427,6 @@ p,li,dd,.mono,.dim,label,small,.row span,.cap{text-shadow:0 1px 3px rgba(0,0,0,.
 .work .idx,.work .tile .cap{display:none!important}
 .work .tile img,.work .tile video{inset:-1px!important;width:calc(100% + 2px)!important;height:calc(100% + 2px)!important}
 .work .tile:hover img,.work .tile:hover video{transform:scale(var(--z,1))!important}
-.dealbar,.tier,.mt{background:#FF5A1F!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;border-color:#FF5A1F!important}
-.dealbar *,.tier *,.mt *{color:#0a0a0a!important;-webkit-text-fill-color:#0a0a0a!important;text-shadow:none!important}
-.tier li::before,.tier ul li::marker{background:#0a0a0a!important;color:#0a0a0a!important}
-.dealbar .cta,.dealbar .btn,.tier .cta,.tier .btn,.tier a,.mt a.cta{background:#0a0a0a!important;color:#EDEBE6!important;-webkit-text-fill-color:#EDEBE6!important}
-.dealbar .cta *,.dealbar .btn *,.tier .cta *,.tier .btn *,.tier a *{color:#EDEBE6!important;-webkit-text-fill-color:#EDEBE6!important}
-.tier b,.mt b,.tier b *,.mt b *,.svc .price b{color:#0a0a0a!important;-webkit-text-fill-color:#0a0a0a!important}
-#engine .deal{background:#FF5A1F!important;padding:14px 18px!important;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
-#engine .formats{background:#FF5A1F!important;padding:clamp(18px,2.4vw,32px)!important}
-#engine .deal,#engine .deal *,#engine .formats,#engine .formats *{color:#0a0a0a!important;-webkit-text-fill-color:#0a0a0a!important;text-shadow:none!important}
-#engine .deal b{background:#0a0a0a!important;color:#FF5A1F!important;-webkit-text-fill-color:#FF5A1F!important;padding:3px 8px}
-#engine .formats li,#engine .formats .phases>div{background:transparent!important;border-color:rgba(10,10,10,.55)!important}
 #journey{transition:opacity .8s ease}
 .head .no,.head h2 .jp,.row .views,.open .o-lines .mono:first-child,#contact .big,#contact a[href^="tel"],.cta-ln,.engine .notjust span{color:#FF5A1F!important;-webkit-text-fill-color:#FF5A1F!important}
 .head h2 .jp{opacity:1}
@@ -450,7 +439,7 @@ nav ul a:hover,nav .book{color:#FF5A1F!important}
 <body>
 <div id="wall" aria-hidden="true"><video autoplay muted loop playsinline preload="auto" poster="media/wall-poster.jpg?v=2"><source src="media/wall.webm?v=2" type="video/webm"><source src="media/wall.mp4?v=2" type="video/mp4"></video></div><div id="wall-dim" aria-hidden="true"></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="liquid" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.008 0.02" numOctaves="2" seed="7" result="n"><animate attributeName="baseFrequency" dur="11s" values="0.008 0.02;0.012 0.016;0.006 0.024;0.008 0.02" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" in2="n" scale="7" xChannelSelector="R" yChannelSelector="G"/></filter></defs></svg>
-<video id="journey" poster="media/journey-poster.jpg" muted playsinline preload="auto" aria-hidden="true"><source src="media/journey.webm" type="video/webm"><source src="media/journey.mp4" type="video/mp4"></video><div id="journey-dim" aria-hidden="true"></div>
+<video id="journey" muted playsinline preload="none" aria-hidden="true"></video><div id="journey-dim" aria-hidden="true"></div>
 
 <nav aria-label="Main">
   <a class="brand" href="#top"><img class="navlogo" src="media/logo-liquid-mark.webp" alt="FRAMEXGOD logo" width="160" height="160">Frame X God</a>
