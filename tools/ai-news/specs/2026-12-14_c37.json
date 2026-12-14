@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-14",
+  "slug": "c37",
+  "code": "FXG-N037",
+  "tag": "AI × FILM",
+  "source": "SRC: THE A.V. CLUB · DEC 13 2026",
+  "slides": [
+    {
+      "bg": "s1",
+      "head": "Joe Carnahan used Claude\nto research his Bad Boys 5 script.",
+      "lift": 120,
+      "focus": [
+        0.363,
+        0.559
+      ],
+      "size": 42
+    },
+    {
+      "bg": "s2",
+      "head": "Three and a half weeks.",
+      "body": "That is how long Carnahan says the screenplay took. He co-wrote 2020’s Bad Boys for Life. The fifth film has no official green light yet.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "bg": "s3",
+      "head": "A research assistant.",
+      "body": "He asked Claude for specifics, like which gun an obnoxious billionaire might own. He also asked if his setups paid off.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "bg": "s4",
+      "head": "It writes nothing.",
+      "body": "Carnahan set two rules for the tool. It does not write anything, and it does not comment unless he asks.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "bg": "s5",
+      "head": "He sees the cost too.",
+      "body": "Carnahan says AI is causing “compression and collapse” inside the studio system. He says it will also cost people work.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "bg": "s6",
+      "head": "Keep the writing yours.",
+      "body": "Let AI look things up and test your setups. Then you decide every line that stays.",
+      "lift": 100,
+      "focus": [
+        0.4,
+        0.575
+      ],
+      "tag": "FRAMEXGOD TAKE"
+    },
+    {
+      "bg": "s7",
+      "head": "Follow @framexgod\nfor AI × film news.",
+      "body": "New stories every week.",
+      "lift": 50,
+      "focus": [
+        0.6,
+        0.43
+      ],
+      "swipe": "@FRAMEXGOD",
+      "negative": false
+    }
+  ]
+}
