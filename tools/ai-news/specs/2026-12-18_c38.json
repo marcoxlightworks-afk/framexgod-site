@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-18",
+  "slug": "c38",
+  "code": "FXG-N038",
+  "tag": "AI × MUSIC",
+  "source": "SRC: MUSIC BUSINESS WORLDWIDE · DEC 16 2026",
+  "slides": [
+    {
+      "bg": "s1",
+      "head": "Suno ships v6.1 after users\ncomplained of muffled audio.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.66
+      ],
+      "size": 42
+    },
+    {
+      "bg": "s2",
+      "head": "Two new models.",
+      "body": "Suno has started rolling out v6.1 and v6.1-wild. The wild model varies its melodies more from one take to the next.",
+      "lift": 60,
+      "focus": [
+        0.72,
+        0.5
+      ]
+    },
+    {
+      "bg": "s3",
+      "head": "The fix for v6.",
+      "body": "Users flagged muffled audio and quality loss in longer songs. Suno says v6.1 holds its quality from start to finish.",
+      "lift": 120,
+      "focus": [
+        0.79,
+        0.5
+      ]
+    },
+    {
+      "bg": "s4",
+      "head": "Cleaner stems.",
+      "body": "Suno says less vocal sound bleeds into the instrument stems. That makes tracks easier to edit in a DAW.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.55
+      ]
+    },
+    {
+      "bg": "s5",
+      "head": "Paid plans only.",
+      "body": "Pro, Premier and Platinum subscribers get v6.1. Free users stay on v6-mini. A standard run still costs 10 credits.",
+      "lift": 120,
+      "focus": [
+        0.47,
+        0.45
+      ]
+    },
+    {
+      "bg": "s6",
+      "head": "Test it on your stems.",
+      "body": "These are Suno’s own claims. Run your usual prompts and listen to the stems before you trust the update.",
+      "lift": 100,
+      "focus": [
+        0.34,
+        0.47
+      ],
+      "tag": "FRAMEXGOD TAKE"
+    },
+    {
+      "bg": "s7",
+      "head": "Follow @framexgod\nfor AI × music news.",
+      "body": "New stories every week.",
+      "lift": 50,
+      "focus": [
+        0.6,
+        0.43
+      ],
+      "swipe": "@FRAMEXGOD",
+      "negative": false
+    }
+  ]
+}
