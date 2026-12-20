@@ -411,6 +411,17 @@
       "code": "FXG-N039",
       "via": "publish.py",
       "media_id": "18104155688104139"
+    },
+    {
+      "date": "2026-12-20",
+      "slug": "c40",
+      "n": 7,
+      "topic": "Bombay High Court interim order protecting Shreya Ghoshal's voice and image from AI cloning (Justice Kamal Khata, Dec 17 2026; Bar & Bench, Neha Joshi, Dec 18 2026): Shreya Ghoshal v. Starbar Corporation; suit names VoiceStars, Lalals, ModelsLab, Jammable, Any Voice Lab; AI voice models restrained; three domains suspended; uploader details within two weeks; relied on Arijit Singh order; next hearing March 30 2027",
+      "permalink": "https://www.instagram.com/p/DhMDE8ykarV/",
+      "posted_at": "2026-12-20T23:08:35+0000",
+      "code": "FXG-N040",
+      "via": "publish.py",
+      "media_id": "18377919583212431"
     }
   ],
   "covered_topics": [
@@ -452,6 +463,7 @@
     "Pew Research Center survey on AI's impact on arts and entertainment (Dec 9 2026): 52% of U.S. adults expect a negative impact, up from 39% in 2024; ages 18-29 at 69%; 72% say AI is moving too quickly",
     "Joe Carnahan used Claude as a research assistant on his Bad Boys 5 script (The Bulwark Goes to Hollywood podcast, Dec 11 2026; The A.V. Club Dec 13 2026): draft in three and a half weeks, rules that it writes nothing and comments only when asked, AI causing 'compression and collapse' in the studio system; no official green light yet",
     "Suno v6.1 and v6.1-wild rollout after v6 muffled-audio complaints (Suno blog Dec 14 2026; MBW Dec 16 2026): cleaner stems, better prompt and MIDI following, paid plans only, 10 credits per standard generation",
-    "Estate-approved AI Clark Gable stars in Shortical microdrama The King of Hollywood (debut Dec 17 2026; VP Land, Dec 18 2026): episodes 90 seconds to two minutes; estate managed by John Clark Gable and Debra Hartsell Gable; CMG Worldwide brokered; AI Bettie Page with her estate's permission; feature-length project to follow, no details; AI tools not named"
+    "Estate-approved AI Clark Gable stars in Shortical microdrama The King of Hollywood (debut Dec 17 2026; VP Land, Dec 18 2026): episodes 90 seconds to two minutes; estate managed by John Clark Gable and Debra Hartsell Gable; CMG Worldwide brokered; AI Bettie Page with her estate's permission; feature-length project to follow, no details; AI tools not named",
+    "Bombay High Court interim order protecting Shreya Ghoshal's voice from AI cloning (Dec 17 2026; Bar & Bench Dec 18 2026): VoiceStars, Lalals, ModelsLab, Jammable, Any Voice Lab named; three domains suspended; next hearing March 30 2027"
   ]
 }
