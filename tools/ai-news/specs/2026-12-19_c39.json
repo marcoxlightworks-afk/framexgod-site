@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-19",
+  "slug": "c39",
+  "code": "FXG-N039",
+  "tag": "AI × FILM",
+  "source": "SRC: VP LAND · DEC 18 2026",
+  "slides": [
+    {
+      "bg": "s1",
+      "head": "Clark Gable’s estate approved an AI\nversion of him for a new series.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "size": 42
+    },
+    {
+      "bg": "s2",
+      "head": "The King of Hollywood.",
+      "body": "A Christmas microdrama on the Shortical app. The AI Gable plays Nick, a playboy who falls for a studio head.",
+      "lift": 110,
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "bg": "s3",
+      "head": "His family signed off.",
+      "body": "Son John Clark Gable and daughter-in-law Debra Hartsell Gable manage the estate. They check that his voice and look are right.",
+      "lift": 110,
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "bg": "s4",
+      "head": "Two minutes at most.",
+      "body": "Episodes run 90 seconds to two minutes. An AI Bettie Page is in it too, with her estate’s permission.",
+      "lift": 110,
+      "focus": [
+        0.38,
+        0.45
+      ]
+    },
+    {
+      "bg": "s5",
+      "head": "A longer film is planned.",
+      "body": "Shortical says a feature-length project will follow. It has shared no details. Reports don’t name the AI tools used.",
+      "lift": 110,
+      "focus": [
+        0.42,
+        0.42
+      ]
+    },
+    {
+      "bg": "s6",
+      "head": "Get permission first.",
+      "body": "This likeness was licensed by the estate. Before you put a real person’s face or voice in AI work, get a yes in writing.",
+      "lift": 110,
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "tag": "FRAMEXGOD TAKE"
+    },
+    {
+      "bg": "s7",
+      "head": "Follow @framexgod\nfor AI × film news.",
+      "body": "New stories every week.",
+      "lift": 50,
+      "focus": [
+        0.6,
+        0.43
+      ],
+      "swipe": "@FRAMEXGOD",
+      "negative": false
+    }
+  ]
+}
