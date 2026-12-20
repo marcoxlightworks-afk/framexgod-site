@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-20",
+  "slug": "c40",
+  "code": "FXG-N040",
+  "tag": "AI × MUSIC",
+  "source": "SRC: BAR & BENCH · DEC 18 2026",
+  "slides": [
+    {
+      "bg": "s1",
+      "head": "An Indian court blocked AI apps from\ncloning Shreya Ghoshal’s voice.",
+      "lift": 120,
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "size": 42
+    },
+    {
+      "bg": "s2",
+      "head": "Bombay High Court acts.",
+      "body": "Justice Kamal Khata passed an interim order on December 17 in Shreya Ghoshal v. Starbar Corporation.",
+      "lift": 110,
+      "focus": [
+        0.36,
+        0.46
+      ]
+    },
+    {
+      "bg": "s3",
+      "head": "Five platforms named.",
+      "body": "The suit names VoiceStars, Lalals, ModelsLab, Jammable and Any Voice Lab. AI voice models of her are barred.",
+      "lift": 110,
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "bg": "s4",
+      "head": "Fake sites go dark.",
+      "body": "Three sites using her name are suspended. Platforms must share uploader details within two weeks.",
+      "lift": 110,
+      "focus": [
+        0.5,
+        0.53
+      ]
+    },
+    {
+      "bg": "s5",
+      "head": "Built on an earlier case.",
+      "body": "The court relied on a past order in singer Arijit Singh’s suit. The next hearing is March 30, 2027.",
+      "lift": 110,
+      "focus": [
+        0.5,
+        0.45
+      ]
+    },
+    {
+      "bg": "s6",
+      "head": "Use voices you own.",
+      "body": "Cloning a real singer is now a legal risk. Use your own voice, or get consent in writing.",
+      "lift": 110,
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "tag": "FRAMEXGOD TAKE"
+    },
+    {
+      "bg": "s7",
+      "head": "Follow @framexgod\nfor AI × music news.",
+      "body": "New stories every week.",
+      "lift": 50,
+      "focus": [
+        0.6,
+        0.43
+      ],
+      "swipe": "@FRAMEXGOD",
+      "negative": false
+    }
+  ]
+}
