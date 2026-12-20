@@ -400,6 +400,17 @@
       "code": "FXG-N038",
       "via": "publish.py",
       "media_id": "18135304852836213"
+    },
+    {
+      "date": "2026-12-19",
+      "slug": "c39",
+      "n": 7,
+      "topic": "Estate-approved AI Clark Gable stars in Shortical microdrama The King of Hollywood (debut Dec 17 2026; VP Land, Dec 18 2026): episodes 90 seconds to two minutes; estate managed by John Clark Gable and Debra Hartsell Gable; CMG Worldwide brokered; AI Bettie Page with her estate's permission; feature-length project to follow, no details; AI tools not named",
+      "permalink": "https://www.instagram.com/p/DhKDZrrjkQj/",
+      "posted_at": "2026-12-20T04:32:56+0000",
+      "code": "FXG-N039",
+      "via": "publish.py",
+      "media_id": "18104155688104139"
     }
   ],
   "covered_topics": [
@@ -440,6 +451,7 @@
     "Black Forest Labs FLUX 3.1 Video launch (Dec 9 2026, BFL blog): first on both Design Arena reference-to-video leaderboards (1338 / 1400 Elo), 28.1 seconds for a five-second 720p video from two references, images + video clips + audio in one request",
     "Pew Research Center survey on AI's impact on arts and entertainment (Dec 9 2026): 52% of U.S. adults expect a negative impact, up from 39% in 2024; ages 18-29 at 69%; 72% say AI is moving too quickly",
     "Joe Carnahan used Claude as a research assistant on his Bad Boys 5 script (The Bulwark Goes to Hollywood podcast, Dec 11 2026; The A.V. Club Dec 13 2026): draft in three and a half weeks, rules that it writes nothing and comments only when asked, AI causing 'compression and collapse' in the studio system; no official green light yet",
-    "Suno v6.1 and v6.1-wild rollout after v6 muffled-audio complaints (Suno blog Dec 14 2026; MBW Dec 16 2026): cleaner stems, better prompt and MIDI following, paid plans only, 10 credits per standard generation"
+    "Suno v6.1 and v6.1-wild rollout after v6 muffled-audio complaints (Suno blog Dec 14 2026; MBW Dec 16 2026): cleaner stems, better prompt and MIDI following, paid plans only, 10 credits per standard generation",
+    "Estate-approved AI Clark Gable stars in Shortical microdrama The King of Hollywood (debut Dec 17 2026; VP Land, Dec 18 2026): episodes 90 seconds to two minutes; estate managed by John Clark Gable and Debra Hartsell Gable; CMG Worldwide brokered; AI Bettie Page with her estate's permission; feature-length project to follow, no details; AI tools not named"
   ]
 }
