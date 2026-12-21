@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-21",
+ "slug": "c41",
+ "code": "FXG-N041",
+ "tag": "AI × FILM",
+ "source": "SRC: VARIETY · DEC 21 2026",
+ "slides": [
+  {
+   "bg": "s1",
+   "head": "Ben Affleck says Netflix made him\nput AI back into his movie.",
+   "lift": 120,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "size": 42
+  },
+  {
+   "bg": "s2",
+   "head": "First, take it out.",
+   "body": "While Netflix negotiated to buy his AI startup, Affleck says, lawyers told him to strip all AI from Animals.",
+   "lift": 110,
+   "focus": [
+    0.5,
+    0.27
+   ]
+  },
+  {
+   "bg": "s3",
+   "head": "A $587 million deal.",
+   "body": "Netflix bought InterPositive, Affleck’s AI tools startup. He joined Netflix as a senior adviser.",
+   "lift": 110,
+   "focus": [
+    0.445,
+    0.4
+   ]
+  },
+  {
+   "bg": "s4",
+   "head": "Then, put it back.",
+   "body": "After the deal closed, Affleck says, Netflix wanted AI in the film. Release was two weeks away.",
+   "lift": 110,
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "bg": "s5",
+   "head": "The real AI went unnoticed.",
+   "body": "Affleck says the shots viewers mocked as AI were not AI. Nobody pointed out the real ones.",
+   "lift": 110,
+   "focus": [
+    0.5,
+    0.49
+   ]
+  },
+  {
+   "bg": "s6",
+   "head": "Log every AI shot.",
+   "body": "Clients change their minds late. Know which shots use AI, and keep a clean version of each one.",
+   "lift": 110,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "tag": "FRAMEXGOD TAKE"
+  },
+  {
+   "bg": "s7",
+   "head": "Follow @framexgod\nfor AI × film news.",
+   "body": "New stories every week.",
+   "lift": 50,
+   "focus": [
+    0.6,
+    0.43
+   ],
+   "swipe": "@FRAMEXGOD",
+   "negative": false
+  }
+ ]
+}
