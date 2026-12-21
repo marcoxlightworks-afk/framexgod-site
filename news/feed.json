@@ -422,6 +422,17 @@
       "code": "FXG-N040",
       "via": "publish.py",
       "media_id": "18377919583212431"
+    },
+    {
+      "date": "2026-12-21",
+      "slug": "c41",
+      "n": 7,
+      "topic": "Ben Affleck says Netflix had him put AI back into Animals two weeks before release (The Atlantic's Nicholas Thompson podcast; Variety, Corbin Bolies, Dec 21 2026): lawyers told him to remove all AI during the InterPositive acquisition talks; $587M deal; senior adviser role; shots mocked as AI were not AI; Netflix did not immediately comment",
+      "permalink": "https://www.instagram.com/p/DhOnpqPjvNn/",
+      "posted_at": "2026-12-21T23:06:39+0000",
+      "code": "FXG-N041",
+      "via": "publish.py",
+      "media_id": "18102352790556701"
     }
   ],
   "covered_topics": [
@@ -464,6 +475,7 @@
     "Joe Carnahan used Claude as a research assistant on his Bad Boys 5 script (The Bulwark Goes to Hollywood podcast, Dec 11 2026; The A.V. Club Dec 13 2026): draft in three and a half weeks, rules that it writes nothing and comments only when asked, AI causing 'compression and collapse' in the studio system; no official green light yet",
     "Suno v6.1 and v6.1-wild rollout after v6 muffled-audio complaints (Suno blog Dec 14 2026; MBW Dec 16 2026): cleaner stems, better prompt and MIDI following, paid plans only, 10 credits per standard generation",
     "Estate-approved AI Clark Gable stars in Shortical microdrama The King of Hollywood (debut Dec 17 2026; VP Land, Dec 18 2026): episodes 90 seconds to two minutes; estate managed by John Clark Gable and Debra Hartsell Gable; CMG Worldwide brokered; AI Bettie Page with her estate's permission; feature-length project to follow, no details; AI tools not named",
-    "Bombay High Court interim order protecting Shreya Ghoshal's voice from AI cloning (Dec 17 2026; Bar & Bench Dec 18 2026): VoiceStars, Lalals, ModelsLab, Jammable, Any Voice Lab named; three domains suspended; next hearing March 30 2027"
+    "Bombay High Court interim order protecting Shreya Ghoshal's voice from AI cloning (Dec 17 2026; Bar & Bench Dec 18 2026): VoiceStars, Lalals, ModelsLab, Jammable, Any Voice Lab named; three domains suspended; next hearing March 30 2027",
+    "Ben Affleck says Netflix had him put AI back into Animals two weeks before release (The Atlantic's Nicholas Thompson podcast; Variety, Corbin Bolies, Dec 21 2026): lawyers told him to remove all AI during the InterPositive acquisition talks; $587M deal; senior adviser role; shots mocked as AI were not AI; Netflix did not immediately comment"
   ]
 }
