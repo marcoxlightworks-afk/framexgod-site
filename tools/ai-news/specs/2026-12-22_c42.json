@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-22",
+ "slug": "c42",
+ "code": "FXG-N042",
+ "tag": "AI × MUSIC",
+ "source": "SRC: DEEZER NEWSROOM · DEC 21 2026",
+ "slides": [
+  {
+   "bg": "s1",
+   "head": "Deezer now lets you hide\nAI songs from search.",
+   "lift": 120,
+   "focus": [
+    0.41,
+    0.5
+   ],
+   "size": 46
+  },
+  {
+   "bg": "s2",
+   "head": "90,000 AI tracks a day.",
+   "body": "That is roughly what Deezer says it receives. On peak days, it is more than half of all new music delivered.",
+   "lift": 30,
+   "focus": [
+    0.5,
+    0.42
+   ]
+  },
+  {
+   "bg": "s3",
+   "head": "You may already have some.",
+   "body": "74% of people surveyed don’t think their playlists hold fully AI music. Deezer’s data on new users says 57% do.",
+   "lift": 110,
+   "focus": [
+    0.426,
+    0.485
+   ]
+  },
+  {
+   "bg": "s4",
+   "head": "Few people press play.",
+   "body": "Fully AI music gets 1 to 3% of Deezer’s streams. Up to 85% of those plays were fraudulent in 2025, Deezer says.",
+   "lift": 110,
+   "focus": [
+    0.407,
+    0.407
+   ]
+  },
+  {
+   "bg": "s5",
+   "head": "Hidden, not banned.",
+   "body": "The switch covers search. Deezer already keeps detected AI tracks out of recommendations, but you can still play them.",
+   "lift": 110,
+   "focus": [
+    0.544,
+    0.56
+   ]
+  },
+  {
+   "bg": "s6",
+   "head": "Keep proof you made it.",
+   "body": "Detectors now shape who gets found. Save your sessions, stems and drafts for every song you release.",
+   "lift": 110,
+   "focus": [
+    0.486,
+    0.504
+   ],
+   "tag": "FRAMEXGOD TAKE"
+  },
+  {
+   "bg": "s7",
+   "head": "Follow @framexgod\nfor AI × music news.",
+   "body": "New stories every week.",
+   "lift": 50,
+   "focus": [
+    0.6,
+    0.43
+   ],
+   "swipe": "@FRAMEXGOD",
+   "negative": false
+  }
+ ]
+}
