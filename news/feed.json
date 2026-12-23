@@ -444,6 +444,17 @@
       "code": "FXG-N042",
       "via": "publish.py",
       "media_id": "18105690071414489"
+    },
+    {
+      "date": "2026-12-23",
+      "slug": "c43",
+      "n": 7,
+      "topic": "Kevin Feige says AI in filmmaking is 'inevitable' but Marvel has not used it yet (Cleo Abram YouTube interview, Dec 22 2026): interest is efficiency on expensive movies and new ways to tell stories; doubts a perfect-shot button; compares it to Avid replacing film cutting in two or three years; 'no interest' in AI-generated scripts, stories or performances (YTN interview, TheWrap Dec 7 2026)",
+      "permalink": "https://www.instagram.com/p/DhTxT35kc8K/",
+      "posted_at": "2026-12-23T23:07:16+0000",
+      "code": "FXG-N043",
+      "via": "publish.py",
+      "media_id": "18031287263928341"
     }
   ],
   "covered_topics": [
@@ -488,6 +499,7 @@
     "Estate-approved AI Clark Gable stars in Shortical microdrama The King of Hollywood (debut Dec 17 2026; VP Land, Dec 18 2026): episodes 90 seconds to two minutes; estate managed by John Clark Gable and Debra Hartsell Gable; CMG Worldwide brokered; AI Bettie Page with her estate's permission; feature-length project to follow, no details; AI tools not named",
     "Bombay High Court interim order protecting Shreya Ghoshal's voice from AI cloning (Dec 17 2026; Bar & Bench Dec 18 2026): VoiceStars, Lalals, ModelsLab, Jammable, Any Voice Lab named; three domains suspended; next hearing March 30 2027",
     "Ben Affleck says Netflix had him put AI back into Animals two weeks before release (The Atlantic's Nicholas Thompson podcast; Variety, Corbin Bolies, Dec 21 2026): lawyers told him to remove all AI during the InterPositive acquisition talks; $587M deal; senior adviser role; shots mocked as AI were not AI; Netflix did not immediately comment",
-    "Deezer switches on its AI music filter (Deezer Newsroom, Dec 21 2026): listeners can hide detected fully AI tracks from search; nearly 90,000 fully AI tracks a day, over 50% of deliveries on peak days; 1-3% of streams, up to 85% of those fraudulent in 2025; Ipsos survey: 74% don't think they have fully AI music in playlists, Deezer data on new users says 57% do"
+    "Deezer switches on its AI music filter (Deezer Newsroom, Dec 21 2026): listeners can hide detected fully AI tracks from search; nearly 90,000 fully AI tracks a day, over 50% of deliveries on peak days; 1-3% of streams, up to 85% of those fraudulent in 2025; Ipsos survey: 74% don't think they have fully AI music in playlists, Deezer data on new users says 57% do",
+    "Kevin Feige says AI in filmmaking is 'inevitable' but Marvel has not used it yet (Cleo Abram YouTube interview, Dec 22 2026): interest is efficiency on expensive movies and new ways to tell stories; doubts a perfect-shot button; compares it to Avid replacing film cutting in two or three years; 'no interest' in AI-generated scripts, stories or performances (YTN interview, TheWrap Dec 7 2026)"
   ]
 }
