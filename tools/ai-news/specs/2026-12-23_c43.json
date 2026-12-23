@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-23",
+ "slug": "c43",
+ "code": "FXG-N043",
+ "tag": "AI × FILM",
+ "source": "SRC: CLEO ABRAM, YOUTUBE · DEC 22 2026",
+ "slides": [
+  {
+   "bg": "s1",
+   "head": "Kevin Feige says AI is inevitable.\nMarvel has not used it yet.",
+   "lift": 120,
+   "focus": [
+    0.46,
+    0.37
+   ],
+   "size": 44
+  },
+  {
+   "bg": "s2",
+   "head": "The pull is cost.",
+   "body": "Marvel’s movies are very expensive. Feige says its interest in AI would be making them more efficiently.",
+   "lift": 110,
+   "focus": [
+    0.45,
+    0.41
+   ]
+  },
+  {
+   "bg": "s3",
+   "head": "No perfect button.",
+   "body": "Could AI make every shot perfect at one press? “I don’t think so,” says Feige. He expects sameness, then boredom.",
+   "lift": 110,
+   "focus": [
+    0.5,
+    0.385
+   ]
+  },
+  {
+   "bg": "s4",
+   "head": "He saw film cutting end.",
+   "body": "The closest match he knows is Avid, the digital editing system. In two or three years, he says, cutting on film was gone.",
+   "lift": 70,
+   "focus": [
+    0.5,
+    0.415
+   ]
+  },
+  {
+   "bg": "s5",
+   "head": "Scripts and acting are off limits.",
+   "body": "In an interview reported December 7, Feige said Marvel has “no interest” in AI-generated scripts, stories or performances.",
+   "lift": 110,
+   "focus": [
+    0.33,
+    0.4
+   ]
+  },
+  {
+   "bg": "s6",
+   "head": "Learn it before you need it.",
+   "body": "When Avid arrived, some editors learned it and some moved on. Test AI on small shots now, while the stakes are low.",
+   "lift": 60,
+   "focus": [
+    0.5,
+    0.72
+   ],
+   "tag": "FRAMEXGOD TAKE"
+  },
+  {
+   "bg": "s7",
+   "head": "Follow @framexgod\nfor AI × film news.",
+   "body": "New stories every week.",
+   "lift": 50,
+   "focus": [
+    0.6,
+    0.43
+   ],
+   "swipe": "@FRAMEXGOD",
+   "negative": false
+  }
+ ]
+}
