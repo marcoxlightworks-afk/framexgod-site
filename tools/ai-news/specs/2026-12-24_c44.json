@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-24",
+ "slug": "c44",
+ "code": "FXG-N044",
+ "tag": "AI × GAMING",
+ "source": "SRC: KOTAKU · DEC 23 2026",
+ "slides": [
+  {
+   "bg": "s1",
+   "head": "Two AIs played Fortnite.\nNow Epic is warning of bans.",
+   "size": 44,
+   "lift": 110,
+   "focus": [
+    0.5,
+    0.385
+   ]
+  },
+  {
+   "bg": "s2",
+   "head": "The score was 3-0.",
+   "body": "On December 21, streamers Lacy and StableRonaldo let AI play a one-on-one for them. StableRonaldo’s AI won.",
+   "lift": 60,
+   "focus": [
+    0.72,
+    0.56
+   ]
+  },
+  {
+   "bg": "s3",
+   "head": "The player was ChatGPT.",
+   "body": "The feature is Skydive, released December 14. It watches the screen, takes voice instructions and runs the mouse.",
+   "lift": 90,
+   "focus": [
+    0.5,
+    0.43
+   ]
+  },
+  {
+   "bg": "s4",
+   "head": "Epic drew a line.",
+   "body": "AI agents can playtest your own unpublished islands. Using them on published islands can lead to a suspension or ban.",
+   "lift": 170,
+   "focus": [
+    0.34,
+    0.62
+   ]
+  },
+  {
+   "bg": "s5",
+   "head": "Fine to build. Not to play.",
+   "body": "On December 23, Fortnite called AI “a great tool for helping make games” that can be an unfair advantage when playing them.",
+   "lift": 105,
+   "focus": [
+    0.5,
+    0.22
+   ]
+  },
+  {
+   "bg": "s6",
+   "head": "Let AI test your work.",
+   "body": "An agent can try your game, app or site before people do. Use it to find what breaks, then make the final call yourself.",
+   "lift": 110,
+   "tag": "FRAMEXGOD TAKE",
+   "focus": [
+    0.465,
+    0.42
+   ]
+  },
+  {
+   "bg": "s7",
+   "head": "Follow @framexgod\nfor AI × gaming news.",
+   "body": "New stories every week.",
+   "lift": 50,
+   "focus": [
+    0.6,
+    0.43
+   ],
+   "swipe": "@FRAMEXGOD",
+   "negative": false
+  }
+ ]
+}
