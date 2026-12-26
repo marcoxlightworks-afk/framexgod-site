@@ -1,0 +1,82 @@
+{
+ "date": "2026-12-26",
+ "slug": "c45",
+ "code": "FXG-N045",
+ "tag": "AI × MUSIC",
+ "source": "SRC: AFP VIA GMA NEWS · DEC 26 2026",
+ "slides": [
+  {
+   "bg": "s1",
+   "head": "An AI song hit No. 1 in Korea.\nNow the royalty rules change.",
+   "lift": 110,
+   "focus": [
+    0.5,
+    0.42
+   ],
+   "size": 44
+  },
+  {
+   "bg": "s2",
+   "head": "70 million views.",
+   "body": "“The Adult I Dreamed Of” is sung by an AI persona. It topped a Korean TV chart show in November and reached No. 1 on Melon.",
+   "lift": 110,
+   "focus": [
+    0.5,
+    0.452
+   ]
+  },
+  {
+   "bg": "s3",
+   "head": "Royalties open January 4.",
+   "body": "KOMCA, South Korea’s music copyright body, will accept AI-assisted songs. Only the human-made parts earn royalties.",
+   "lift": 70,
+   "focus": [
+    0.564,
+    0.458
+   ]
+  },
+  {
+   "bg": "s4",
+   "head": "One-click songs stay out.",
+   "body": "A track with no human creative input can’t be registered. KOMCA plans to use AI detection and a listening team.",
+   "lift": 130,
+   "focus": [
+    0.5,
+    0.349
+   ]
+  },
+  {
+   "bg": "s5",
+   "head": "Show your work.",
+   "body": "Songwriters must say where they used AI and name the tools. Project files and revision histories count as records.",
+   "lift": 110,
+   "focus": [
+    0.5,
+    0.42
+   ]
+  },
+  {
+   "bg": "s6",
+   "head": "Save every version.",
+   "body": "Keep your lyrics, drafts and project files from day one. Your process is now part of what gets you paid.",
+   "lift": 110,
+   "focus": [
+    0.775,
+    0.466
+   ],
+   "tag": "FRAMEXGOD TAKE"
+  },
+  {
+   "bg": "s7",
+   "head": "Follow @framexgod\nfor AI × music news.",
+   "body": "New stories every week.",
+   "lift": 50,
+   "focus": [
+    0.6,
+    0.43
+   ],
+   "swipe": "@FRAMEXGOD",
+   "negative": false
+  }
+ ]
+}
